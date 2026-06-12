@@ -1,0 +1,1 @@
+export { attestationDescription } from './attestation';
